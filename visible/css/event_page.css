@@ -2,3 +2,20 @@
     color-scheme:dark;
     color: cornsilk;
 }
+* {
+  margin:0;
+  padding:0;
+}
+body {
+  height:100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.event_card {
+  border:2px solid cornsilk;
+  border-radius:5%;
+  padding:10px;
+}
