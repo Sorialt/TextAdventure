@@ -4,15 +4,32 @@
   <link rel="stylesheet" href="css/event_page.css">
 </head>
 <body>
-    <main class="event_page">
-        <section class="intro" hidden>
-            <p class="temp_warning">this should be hidden</p>
+    <main id="event_page">
+        <section id="intro" hidden>
+            <p id="temp_warning">this should be hidden</p>
         </section>
-        <section class="event_card">
-            <div class="event_card_title">temporary title</div>
-            <img src="tempimage.png" alt="메인 이미지">
-            <p class="event_card_text">temporary text</p>
+        <section id="event_card_field" class="event_card_field">
+            <div class="event_card">
+                <div id="event_card_title_initial" class="event_card_title">temporary title</div>
+                <img id="event_card_image_initial" class="event_card_image" src="tempimage.png" alt="메인 이미지">
+                <p id="event_card_text_initial" class="event_card_text">temporary text</p>
+            </div>
+        </section>
+        <section id="answer_field" hidden>
+            <div id="answer_field_text">
+                <form>
+                    <div id="asdf">
+                        <input type="text" id="answer_text" autofocus placeholder="임시 텍스트 필드">
+                    </div>
+                </form>
+            </div>
+            <div id="answer_field_button">
+                <form>
+                    <button type="submit" id="answer_option_1">임시 버튼</button>
+                </form>
+            </div>
         </section>
     </main>
+    <script src="game.js"></script>
 </body>
 </html>

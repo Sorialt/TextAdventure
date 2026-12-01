@@ -14,8 +14,28 @@ body {
   align-items: center;
 }
 
+
 .event_card {
   border:2px solid cornsilk;
   border-radius:5%;
   padding:10px;
+    @media screen and (max-width: 420px) {
+        width: 100%;
+    }
+    @media screen and (min-width: 420px) {
+        min-width: 420;
+        width: 50vw;
+    }
+  overflow-wrap: break-word;
+}
+.event_card_image{
+    min-width: 90%;
+    align-self: center;
+}
+
+input {
+    width: 100%;
+}
+button {
+    width: 100%;
 }
