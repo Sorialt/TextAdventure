@@ -8,17 +8,17 @@ const event_card = document.querySelector(".event_card")
 const event_card_field = document.querySelector("#event_card_field")
 
 for (let i = 1; i<20;i++){
-    create_new_card();
+    create_new_card('tempimage');
 }
 
-function create_new_card(){
+function create_new_card(image){
     let newCard = document.createElement("div")
     newCard.classList.add("event_card")
     event_card_field.appendChild(newCard)
     let newCardTitle = document.createTextNode("temp new title")
     //newCardTitle.classList.add("event_card_title")
     newCard.appendChild(newCardTitle)
-    let newCardImage = create_image("tempimage.png", "temporary image", "temporary image")
+    let newCardImage = create_image("images/" + image + ".png", "temporary image", "temporary image")
     newCardImage.classList.add("event_card_image")
     newCard.appendChild(newCardImage)
     let newCardText = document.createTextNode("temp new card text")

@@ -13,7 +13,9 @@ body {
   align-items: center;
 }
 
-
+#event_card_initial{
+  display: none;
+}
 
 .event_card {
   border:2px solid cornsilk;
