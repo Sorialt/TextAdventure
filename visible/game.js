@@ -36,3 +36,7 @@ function create_image(src, alt, title){
     return img;
 }
 
+fetch("/api/asdf")
+  .then((res) => res.json())
+  .then((data) => console.log(data.message))
+  .catch((error) => console.error("Request failed:", error));
