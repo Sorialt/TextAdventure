@@ -10,4 +10,4 @@ const RECORDS = path.join(DIRECTORY, "record.json");
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
 
-fs.mkdirSync(DATA_DIRECTORY, { recursive: true });
+fs.mkdirSync(DIRECTORY, { recursive: true });
