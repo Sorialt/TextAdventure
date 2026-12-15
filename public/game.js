@@ -20,26 +20,26 @@ document.querySelector("#intro_input").addEventListener("keydown", function(e){
 })
 
 //need to make a response and event request form, will do after some sleep
-form.addEventListener("submit", async (event) => {
-  event.preventDefault();
-  showMessage("");
-  submitButton.disabled = true;
+// form.addEventListener("submit", async (event) => {
+//   event.preventDefault();
+//   showMessage("");
+//   submitButton.disabled = true;
 
-  try {
-    const data = await request(`/api/${mode}`, {
-      method: "POST",
-      body: JSON.stringify({
-        username: form.elements.username.value,
-        password: password.value
-      })
-    });
-    showSignedIn(data.user);
-  } catch (error) {
-    showMessage(error.message);
-  } finally {
-    submitButton.disabled = false;
-  }
-});
+//   try {
+//     const data = await request(`/api/${mode}`, {
+//       method: "POST",
+//       body: JSON.stringify({
+//         username: form.elements.username.value,
+//         password: password.value
+//       })
+//     });
+//     showSignedIn(data.user);
+//   } catch (error) {
+//     showMessage(error.message);
+//   } finally {
+//     submitButton.disabled = false;
+//   }
+// });
 
 
 for (let i = 1; i<20;i++){
