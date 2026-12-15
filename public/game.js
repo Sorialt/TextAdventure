@@ -7,6 +7,41 @@ event_card_title.innerHTML="Initial Title";
 const event_card = document.querySelector(".event_card")
 const event_card_field = document.querySelector("#event_card_field")
 
+let username = ""
+let user_response
+
+document.querySelector("#intro_input").addEventListener("keydown", function(e){
+    if(e.code=="Enter"){
+        event_card_field.hidden = false;
+        document.querySelector("#intro").hidden = true;
+        username = this.value;
+        console.log(username)
+    }
+})
+
+//need to make a response and event request form, will do after some sleep
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  showMessage("");
+  submitButton.disabled = true;
+
+  try {
+    const data = await request(`/api/${mode}`, {
+      method: "POST",
+      body: JSON.stringify({
+        username: form.elements.username.value,
+        password: password.value
+      })
+    });
+    showSignedIn(data.user);
+  } catch (error) {
+    showMessage(error.message);
+  } finally {
+    submitButton.disabled = false;
+  }
+});
+
+
 for (let i = 1; i<20;i++){
     create_new_card('tempimage');
 }

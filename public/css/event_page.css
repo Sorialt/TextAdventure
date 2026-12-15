@@ -17,6 +17,16 @@ body {
   display: none;
 }
 
+#intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 20vh;
+}
+#intro[hidden] {
+  display: none;
+}
+
 .event_card {
   border:2px solid cornsilk;
   border-radius:5%;

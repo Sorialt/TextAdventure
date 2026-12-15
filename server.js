@@ -42,13 +42,17 @@ function fetchEvent() {
 let records = fetchRecord();
 let events = fetchEvent();
 
+let eventCount = events.events.length
+
 function putRecord() {
   const temporaryFile = `${RECORDS}.tmp`;
   fs.writeFileSync(temporaryFile, JSON.stringify(records, null, 2));
   fs.renameSync(temporaryFile, USERS_FILE);
 }
 
-
+app.post("/api/response", (req) => {
+  const response = typeof req.body.response == "string" ? req.body.response.trim() : "";
+});
 
 app.get("/api/asdf", (req, res) => {
   res.json({ message: "Hello" });

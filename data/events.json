@@ -1,1 +1,25 @@
-{}
+{
+    "events" :[
+        {
+            "id" : 1,
+            "title" : "동전 던지기",
+            "description" : "동전을 발견했습니다.\n던지시겠습니까?",
+            "prompt_type" : "yn",
+            "image" : "coin",
+            "child_encounter" : null
+        }
+    ],
+    "aftermaths" :[
+        {
+            "id" : 1,
+            "title" : "동전 던지기",
+            "description" : "동전을 던졌습니다.\n결과:",
+            "variable" : "chance"
+        },
+        {
+            "id" : 2,
+            "title" : "동전 던지기",
+            "description" : "동전을 던지지 않았습니다."
+        }
+    ]
+}
